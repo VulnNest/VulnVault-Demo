@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simulation Demo</title>
+  <link rel="stylesheet" href="demo.css">
+  <script src="demo.js" defer></script>
+</head>
+<body>
+  <main class="card">
+    <h1>Simulation Demo</h1>
+    <p>Enter a value to try the demo. Your input stays only in this open page.</p>
+
+    <label for="user-input">Input</label>
+    <input id="user-input" type="text" maxlength="200" autocomplete="off">
+
+    <div class="buttons">
+      <button id="run-button" type="button">Run</button>
+      <button id="clear-button" class="secondary" type="button">Clear</button>
+    </div>
+
+    <p id="output" role="status" aria-live="polite">Output will appear here.</p>
+  </main>
+</body>
+</html>
