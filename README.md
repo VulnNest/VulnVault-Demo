@@ -4,7 +4,7 @@ A browser-based demo of VulnVault, a library for writing, organising and reusing
 
 ## Try the demo
 
-[Open the live demo](https://onlyvulns.github.io/VulnVault-Demo/Code/Demo.html)
+[Open the live demo](https://vulnnest.github.io/VulnVault-Demo/Code/Demo.html)
 
 1. Choose a made-up passphrase of at least 15 characters.
 2. Browse and search the sample findings.
