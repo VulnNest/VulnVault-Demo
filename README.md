@@ -1,4 +1,4 @@
-# Simulation Demo
+<img width="1792" height="571" alt="image" src="https://github.com/user-attachments/assets/ea8b860f-1936-4e15-8cd5-bcd4d1516ee7" />
 
 A browser-based demo of **[briefly describe what the simulation does]**. It runs in Chrome without requiring installation.
 
