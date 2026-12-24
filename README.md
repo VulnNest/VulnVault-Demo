@@ -1,6 +1,6 @@
 <img width="1792" height="571" alt="image" src="https://github.com/user-attachments/assets/ea8b860f-1936-4e15-8cd5-bcd4d1516ee7" />
 
-A browser-based demo of VulnVault, a library for writing, organising and reusing penetration testing findings. It runs in Chrome without requiring installation.
+A browser-based demo of VulnVault, a Chrome extension for writing, organising and reusing penetration testing findings. The extension stores and syncs findings in your team's private repo on GitHub, so everyone with access shares one library. The demo simulates GitHub with sample data, so it never connects to a real repo, and runs in Chrome without requiring installation.
 
 ## Try the demo
 
