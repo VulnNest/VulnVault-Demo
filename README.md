@@ -1,7 +1,5 @@
 <img width="1792" height="571" alt="image" src="https://github.com/user-attachments/assets/ea8b860f-1936-4e15-8cd5-bcd4d1516ee7" />
 
-# VulnVault demo
-
 A browser-based demo of VulnVault, a library for writing, organising and reusing penetration testing findings. It runs in Chrome without requiring installation.
 
 ## Try the demo
