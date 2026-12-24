@@ -4,9 +4,7 @@ A browser-based demo of **[briefly describe what the simulation does]**. It runs
 
 ## Try the demo
 
-[Open the live demo](<DEMO_URL>)
-
-Replace `<DEMO_URL>` with the published GitHub Pages link to `code/demo.html`.
+[Open the live demo](https://onlyvulns.github.io/VulnVault-Demo/Code/Demo.html)
 
 ## Run locally
 
