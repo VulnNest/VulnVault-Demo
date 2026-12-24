@@ -1,6 +1,6 @@
 <img width="1792" height="571" alt="image" src="https://github.com/user-attachments/assets/ea8b860f-1936-4e15-8cd5-bcd4d1516ee7" />
 
-A browser demo of VulnVault, a Chrome extension for sharing penetration testing findings through a private GitHub repo. This demonstration is simulated with sample data, and nothing needs installing.
+A browser demo of VulnVault, a Chrome extension for maintaining a professional library of penetration testing findings through a private GitHub repo. This demonstration is a simulation of the extension with sample data, and nothing needs installing.
 
 ## Try the demo
 
