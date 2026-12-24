@@ -1,26 +1,11 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Simulation Demo</title>
-  <link rel="stylesheet" href="Demo.css">
-  <script src="Demo.js" defer></script>
-</head>
-<body>
-  <main class="card">
-    <h1>Simulation Demo</h1>
-    <p>Enter a value to try the demo. Your input stays only in this open page.</p>
+<html lang="en-GB"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>VulnVault demo</title>
+<link rel="stylesheet" href="demo.css">
+</head><body>
+<div id="root"></div>
+<div id="sim-note"><span><b>Demo.</b> GitHub is pretend: no real tokens or client data. Start with a made-up passphrase, then try typing “authorized” in Add Finding.</span><button id="sim-reset">Reset</button><button id="sim-hide" aria-label="Hide this note">✕</button></div>
+<script src="demo.js"></script>
+</body></html>
 
-    <label for="user-input">Input</label>
-    <input id="user-input" type="text" maxlength="200" autocomplete="off">
-
-    <div class="buttons">
-      <button id="run-button" type="button">Run</button>
-      <button id="clear-button" class="secondary" type="button">Clear</button>
-    </div>
-
-    <p id="output" role="status" aria-live="polite">Output will appear here.</p>
-  </main>
-</body>
-</html>
